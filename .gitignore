@@ -1,0 +1,17 @@
+# Challenge files belong to their authors, so they stay out of this repo
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.pdf
+*.zip
+*.rar
+*.7z
+*.wav
+*.mp3
+*.pcap
+*.pcapng
+*.img
+*.bin
+flag*.txt
